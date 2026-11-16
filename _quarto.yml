@@ -4,6 +4,10 @@ project:
   render:
     - CLV_analysis.ipynb
 
+website:
+  plausible-analytics: |
+    <script data-goatcounter="https://siying233.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+
 format:
   html:
     toc: true # 目录

@@ -231,3 +231,5 @@ _site/
 
 # Jupyter
 .ipynb_checkpoi
+/.quarto/
+**/*.quarto_ipynb
