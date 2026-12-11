@@ -1,18 +1,24 @@
-# Customer Base Analysis | CLV 分析
+<div align="center">
 
-本仓库内容是一份完整的 **客户生命周期价值（CLV）分析报告**，所有分析思路、可视化结果与业务结论均已整理为在线网页，可直接查阅。
+# Customer Base Analysis | CLV Analysis
 
-## 🔗 核心分析入口
+English | [简体中文](./README_zh-CN.md)
 
-👉 **[点击查看完整 CLV 分析报告](https://siying233.github.io/customer_base_analysis/CLV_analysis.html)**
+</div>
 
-内容包含：
+This repository hosts a comprehensive **Customer Lifetime Value (CLV) Analysis Report**. All analytical workflows, interactive visualizations, and actionable business insights have been compiled into an online web report for direct viewing.
 
-- 客户价值分层与群体画像
-- CLV 驱动因素拆解
-- 基于算法的营销策略建议
-- 交互式可视化结果
+## 🔗 Live Report
 
-## 📄 许可证
+👉 **[View the Full CLV Analysis Report](https://siying233.github.io/customer_base_analysis/CLV_analysis.html)**
 
-本项目采用 [MIT License](LICENSE) 开源协议。
+Key highlights include:
+
+- Customer value segmentation and persona profiling
+- Decomposition of key CLV drivers
+- Algorithm-driven marketing strategy recommendations
+- Interactive data visualizations
+
+## 📄 License
+
+This project is licensed under the [MIT License](LICENSE).
